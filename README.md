@@ -111,6 +111,6 @@ Check the [Issues](https://www.google.com/search?q=https://github.com/YourLab/Vo
 
 ---
 
-### **Next Step for you:**
+<!--### **Next Step for you:**
 
-Would you like me to generate a **Python script that uses Whisper** to transcribe a short audio clip and then performs a simple **keyword/sentiment analysis** in Spanish? This could be the first "demo" for your students.
+Would you like me to generate a **Python script that uses Whisper** to transcribe a short audio clip and then performs a simple **keyword/sentiment analysis** in Spanish? This could be the first "demo" for your students.-->
